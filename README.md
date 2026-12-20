@@ -137,7 +137,7 @@ A focus timer that transforms concentration sessions into evolving neon string-a
 
 A mobile application for managing household items, warranty information and product records. Features multiple screens, interactive modals, persistent storage, PDF generation and document sharing.
 
-**Stack:** `React Native` `Expo` `JavaScript` `AsyncStorage`
+**Stack:** `React Native` `Expo` `JavaScript` `AsyncStorage` `Supabase`
 
 **Status:** Tested on iPhone
 
