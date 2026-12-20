@@ -203,11 +203,13 @@ A larger campus-style Packet Tracer project with **38 devices**, addressing, top
 <td width="50%" valign="top">
 
 ### 🏢 SeaGoof Ltd Network
-**Enterprise networking coursework · In progress**
+**Enterprise network design and implementation**
 
-A three-floor network design with separate subnets, VLANs, wireless access and planned DHCP/DNS/web/email services. **Troubleshooting and end-to-end validation remain in progress.**
+A three-floor enterprise network designed for 300 client devices. Features VLAN segmentation, inter-VLAN routing, wireless access, DHCP, DNS, HTTP, email services and guest network isolation using ACLs.
 
-**Stack:** `Cisco Packet Tracer` `VLANs` `DHCP` `DNS` `Wireless`
+**Stack:** `Cisco Packet Tracer` `IPv4` `VLANs` `STP` `DHCP` `DNS` `HTTP` `SMTP` `POP3` `ACLs` `Wireless`
+
+**Status:** Completed academic project
 
 </td>
 </tr>
