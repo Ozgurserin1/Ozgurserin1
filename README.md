@@ -79,7 +79,13 @@ A proposed controlled experiment comparing flat and hierarchical rule-based AI e
 
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Expo](https://img.shields.io/badge/Expo_SDK_58-000020?style=flat-square&logo=expo) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![AsyncStorage](https://img.shields.io/badge/AsyncStorage-374151?style=flat-square) ![Expo Go](https://img.shields.io/badge/Expo_Go-000020?style=flat-square&logo=expo) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 
-**Practised:** React components, hooks and state, navigation/multiple screens, `Modal`, persistent local storage, badges and progression systems, bilingual content, iPhone device testing. **In progress:** Supabase authentication and optional cloud sync for SIRIUS.
+**Practised:** React components, React Hooks, state management, multi-screen navigation, interactive modals, AsyncStorage, React Native SVG, Expo ImagePicker, Expo ImageManipulator, Expo FileSystem, Expo Audio, offline image processing, PDF document handling, badges and progression systems, bilingual content and physical iPhone testing.
+
+**Authentication:** Supabase Auth, user registration, email verification, sign-in and sign-out, implemented and tested in HOMI.
+
+**Desktop development:** React Native Web, Electron, Node.js, Inno Setup 7 and GitHub Actions, used for the BLOOM Windows desktop version.
+
+**In progress:** Supabase authentication and optional cloud synchronisation for SIRIUS.
 
 ### 🌍 Web & Full-Stack Development
 
