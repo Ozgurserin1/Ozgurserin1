@@ -116,6 +116,35 @@ A proposed controlled experiment comparing flat and hierarchical rule-based AI e
 ## 🚀 Selected Projects
 
 <table>
+
+  <tr>
+<td width="50%" valign="top">
+
+### 🌸 BLOOM – Focus Canvas
+**Creative productivity mobile application**
+
+A focus timer that transforms concentration sessions into evolving neon string-art. Features multiple artistic patterns, colour palettes, custom session durations and interactive timer controls.
+
+**Stack:** `React Native` `Expo` `JavaScript`
+
+**Status:** Final testing
+
+</td>
+<td width="50%" valign="top">
+
+### 🏠 HOMI – Home Passport
+**Smart household inventory application**
+
+A mobile application for managing household items, warranty information and product records. Features multiple screens, interactive modals, persistent storage, PDF generation and document sharing.
+
+**Stack:** `React Native` `Expo` `JavaScript` `AsyncStorage`
+
+**Status:** Tested on iPhone
+
+</td>
+</tr>
+
+
 <tr>
 <td width="50%" valign="top">
 
