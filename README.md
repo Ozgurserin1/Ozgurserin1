@@ -127,13 +127,17 @@ A proposed controlled experiment comparing flat and hierarchical rule-based AI e
 <td width="50%" valign="top">
 
 ### 🌸 BLOOM – Focus Canvas
-**Creative productivity mobile application**
+**Cross-platform productivity and creative art application**
 
-A focus timer that transforms concentration sessions into evolving neon string-art. Features multiple artistic patterns, colour palettes, custom session durations and interactive timer controls.
+A focus timer that transforms concentration sessions into evolving neon artwork. Features seven artistic patterns, offline photo tracing, camera integration, relaxing audio, interactive timer controls and fullscreen artwork viewing.
 
-**Stack:** `React Native` `Expo` `JavaScript`
+Available as a mobile application and a standalone Windows desktop application.
 
-**Status:** Tested on iphone
+**Stack:** `React Native` `Expo SDK 58` `JavaScript` `React Native SVG` `React Native Web` `Electron` `Inno Setup 7` `GitHub Actions`
+
+**Mobile:** v1.0.0 – Tested on iPhone
+
+**Windows:** v1.1.0 – Packaged and locally launched
 
 </td>
 <td width="50%" valign="top">
