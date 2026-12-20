@@ -143,13 +143,19 @@ Available as a mobile application and a standalone Windows desktop application.
 <td width="50%" valign="top">
 
 ### 🏠 HOMI – Home Passport
-**Smart household inventory application**
+**Smart household inventory and warranty management application**
 
-A mobile application for managing household items, warranty information and product records. Features multiple screens, interactive modals, persistent storage, PDF generation and document sharing.
+A mobile application designed to organise household belongings, purchase information, product photographs, PDF receipts and warranty records.
 
-**Stack:** `React Native` `Expo` `JavaScript` `AsyncStorage` `Supabase`
+Features multi-screen navigation, item management, search functionality, colour-coded warranty indicators, interactive modals, PDF viewing and sharing, and persistent local storage.
 
-**Status:** Tested on iPhone
+Includes Supabase authentication with user registration, email verification, sign-in and sign-out functionality.
+
+**Stack:** `React Native` `Expo SDK 58` `JavaScript` `React Hooks` `AsyncStorage` `Supabase Auth` `Git` `GitHub`
+
+**Version:** v1.0.0 – Initial Release
+
+**Status:** Tested on a physical iPhone using Expo Go
 
 </td>
 </tr>
