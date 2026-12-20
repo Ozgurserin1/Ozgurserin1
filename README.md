@@ -127,7 +127,7 @@ A focus timer that transforms concentration sessions into evolving neon string-a
 
 **Stack:** `React Native` `Expo` `JavaScript`
 
-**Status:** Final testing
+**Status:** Tested on iphone
 
 </td>
 <td width="50%" valign="top">
