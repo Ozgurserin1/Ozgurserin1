@@ -71,7 +71,7 @@ A proposed controlled experiment comparing flat and hierarchical rule-based AI e
 
 <div align="center">
 
-[![Technology icons](https://skillicons.dev/icons?i=react,js,ts,python,html,css,nodejs,express,git,github,vscode,linux,windows,npm,figma,supabase&perline=8)](https://skillicons.dev)
+[![Technology icons](https://skillicons.dev/icons?i=react,js,ts,python,html,css,nodejs,express,git,github,vscode,linux,windows,npm,figma,supabase,electron,githubactions,vite,latex&perline=8)](https://skillicons.dev)
 
 </div>
 
