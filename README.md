@@ -5,7 +5,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=19&amp;duration=3000&amp;pause=900&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=850&amp;lines=React+Native+%2B+Expo+SDK+58;Python+%2B+Interpretable+Artificial+Intelligence;Cisco+Packet+Tracer+%2B+Network+Administration;Full-Stack+Web+Development;Build.+Test.+Document.+Improve." alt="Animated developer introduction" /></a>
 
-**🎓 Computing Student · Bath Spa University · London, UK**
+**💻 Software Developer · Bath Spa University · London, UK**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/Ozgurserin1)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Ozgur-Serin)
@@ -20,7 +20,7 @@
 
 ## 👋 About Me
 
-I'm **Ozgur Serin**, a Computing student at **Bath Spa University**, based in **London**. My academic and independent projects span **cross-platform mobile development, full-stack web development, interpretable artificial intelligence, network administration, and software engineering**.
+I'm **Ozgur Serin**, a **Software Developer** based in **London, UK**, currently studying Computing at **Bath Spa University**. My academic and independent projects span **cross-platform mobile development, desktop application development, full-stack web development, interpretable artificial intelligence, network administration, and software engineering**.
 
 I enjoy developing real applications, testing them on devices, troubleshooting network problems, comparing AI approaches, and writing clear technical documentation. The tools below include technologies I have used in projects, tools I have explored during coursework, and services currently being integrated; they do **not** all imply professional-level proficiency.
 
