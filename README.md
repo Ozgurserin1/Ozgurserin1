@@ -19,7 +19,7 @@
 ---
 
 ## 👋 About Me
-<img align="right" src="./Ozgur_Logo.webp" width="160" alt="Ozgur Logo" />
+<img align="right" src="./Ozgur_Logo.jpg" width="160" alt="Ozgur Logo" />
 
 I'm **Ozgur Serin**, a **Software Developer** based in **London, UK**, currently studying Computing at **Bath Spa University**.
 
