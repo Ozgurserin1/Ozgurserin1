@@ -20,15 +20,20 @@
 
 ## 👋 About Me
 
-I'm **Ozgur Serin**, a **Software Developer** based in **London, UK**, currently studying Computing at **Bath Spa University**. My academic and independent projects span **cross-platform mobile development, desktop application development, full-stack web development, interpretable artificial intelligence, network administration, and software engineering**.
+I'm **Ozgur Serin**, a **Software Developer** based in **London, UK**, currently studying Computing at **Bath Spa University**.
 
-I enjoy developing real applications, testing them on devices, troubleshooting network problems, comparing AI approaches, and writing clear technical documentation. The tools below include technologies I have used in projects, tools I have explored during coursework, and services currently being integrated; they do **not** all imply professional-level proficiency.
+My academic and independent projects span **cross-platform mobile development, desktop application development, full-stack web development, interpretable artificial intelligence, network administration, and software engineering**.
 
-- 📱 **Mobile:** React Native / Expo apps tested with Expo Go on iPhone
-- 🧠 **AI:** Python experiments with transparent, rule-based classification
-- 🌐 **Networking:** Cisco Packet Tracer topologies, addressing and fault diagnosis
-- 🧩 **Web & teamwork:** Front-end/back-end development, GitHub collaboration and reports
-- 🧪 **Approach:** Plan → Implement → Test → Debug → Document
+I am passionate about building practical applications, designing intuitive user experiences, solving technical problems and conducting reproducible AI research. My development approach combines creativity, structured problem-solving, real-device testing and technical documentation.
+
+- 📱 **Mobile Development:** React Native, Expo and iPhone testing
+- 🖥️ **Desktop Development:** Electron, React Native Web and Windows application packaging
+- 🌍 **Full-Stack Development:** React, JavaScript, Node.js and Express
+- 🗄️ **Data & Authentication:** Supabase Auth, AsyncStorage and persistent local storage
+- 🧠 **Artificial Intelligence:** Python, interpretable AI and rule-based systems
+- 🌐 **Network Administration:** Cisco Packet Tracer, VLANs, subnetting and troubleshooting
+- 📚 **Academic Research:** Research preprints, experimental evaluation and technical documentation
+- 🧪 **Development Approach:** Plan → Design → Implement → Test → Debug → Document
 
 ---
 
