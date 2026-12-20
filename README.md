@@ -19,13 +19,28 @@
 ---
 
 ## 👋 About Me
-<img align="right" src="./Ozgur_Logo.jpg" width="160" alt="Ozgur Logo" />
+## 👋 About Me
+
+<table>
+<tr>
+<td width="78%" valign="middle">
 
 I'm **Ozgur Serin**, a **Software Developer** based in **London, UK**, currently studying Computing at **Bath Spa University**.
 
 My academic and independent projects span **cross-platform mobile development, desktop application development, full-stack web development, interpretable artificial intelligence, network administration, and software engineering**.
 
-I am passionate about building practical applications, designing intuitive user experiences, solving technical problems and conducting reproducible AI research. My development approach combines creativity, structured problem-solving, real-device testing and technical documentation.
+I am passionate about building practical applications, designing intuitive user experiences, solving technical problems and conducting reproducible AI research.
+
+</td>
+<td width="22%" align="center" valign="middle">
+
+<img src="./Ozgur_Logo.jpg" width="190" alt="Ozgur Serin Logo" />
+
+</td>
+</tr>
+</table>
+
+### Areas of Expertise
 
 - 📱 **Mobile Development:** React Native, Expo and iPhone testing
 - 🖥️ **Desktop Development:** Electron, React Native Web and Windows application packaging
